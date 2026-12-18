@@ -15,4 +15,4 @@ print('a')
 ## Output
 
 ## Result
-The program printed the characters 'T' and 'a' using character literals. Python has no separate char type, so each one is a string of length 1.
+Thus, the program to print character literals was executed successfully.
