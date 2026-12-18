@@ -28,4 +28,4 @@ print("d:", d)
 ```
 ## Output
 ## Result
-The program evaluated the boolean and arithmetic expressions and printed their results. In arithmetic, True counts as 1 and False counts as 0.
+Thus, the program to evaluate boolean expressions was executed successfully.
