@@ -14,7 +14,6 @@ print('a')
 ```
 ## Output
 T
-
 a
 ## Result
 Thus, the program to print character literals was executed successfully.
