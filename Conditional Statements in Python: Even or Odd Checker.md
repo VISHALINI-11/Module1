@@ -22,6 +22,10 @@ else:
     print("ODD")
 ```
 ## Output
+Enter a number: 7
+ODD
 
+Enter a number: 10
+EVEN
 ## Result
 The Python program checked whether the given number is even or odd using if...else statements, and it ran successfully.
